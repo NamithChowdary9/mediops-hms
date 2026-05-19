@@ -1,0 +1,150 @@
+.pharmacy-page { font-family: 'Manrope', sans-serif; }
+
+.pharm-loading {
+  display: flex; flex-direction: column; align-items: center;
+  justify-content: center; height: 60vh; gap: 16px; color: rgba(148,163,184,0.8);
+}
+
+.pharm-spinner {
+  width: 40px; height: 40px; border: 3px solid rgba(6,182,212,0.2);
+  border-top-color: #06b6d4; border-radius: 50%; animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.pharm-stats {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 14px; margin-bottom: 24px;
+}
+
+.pharm-stat-card {
+  background: rgba(10,14,35,0.8); border: 1px solid rgba(255,255,255,0.06);
+  border-top: 2px solid var(--c); border-radius: 14px; padding: 18px;
+  text-align: center; transition: all 0.3s; backdrop-filter: blur(10px);
+}
+
+.pharm-stat-card:hover { transform: translateY(-3px); box-shadow: 0 10px 30px rgba(0,0,0,0.3); }
+.pharm-stat-icon { font-size: 24px; display: block; margin-bottom: 8px; }
+.pharm-stat-value { font-family: 'Poppins', sans-serif; font-size: 22px; font-weight: 700; margin-bottom: 4px; }
+.pharm-stat-label { font-size: 12px; color: rgba(100,116,139,0.9); }
+
+.pharm-content {
+  background: rgba(10,14,35,0.8); border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 16px; padding: 20px; backdrop-filter: blur(10px);
+}
+
+.pharm-toolbar {
+  display: flex; align-items: center; gap: 12px; margin-bottom: 16px; flex-wrap: wrap;
+}
+
+.pharm-search {
+  flex: 1; min-width: 200px; display: flex; align-items: center; gap: 10px;
+  background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 10px; padding: 0 14px; color: rgba(100,116,139,0.8);
+}
+
+.pharm-search input {
+  flex: 1; background: transparent; border: none; outline: none;
+  padding: 10px 0; font-size: 14px; color: white; font-family: 'Manrope', sans-serif;
+}
+
+.pharm-search input::placeholder { color: rgba(71,85,105,0.8); }
+
+.pharm-filter {
+  background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 10px; padding: 10px 14px; color: rgba(148,163,184,0.9);
+  font-size: 14px; outline: none; font-family: 'Manrope', sans-serif; cursor: pointer;
+}
+
+.pharm-note {
+  display: flex; align-items: center; gap: 8px;
+  background: rgba(6,182,212,0.05); border: 1px solid rgba(6,182,212,0.15);
+  border-radius: 10px; padding: 10px 14px; margin-bottom: 20px;
+  font-size: 13px; color: rgba(6,182,212,0.9);
+}
+
+.pharm-empty {
+  display: flex; flex-direction: column; align-items: center;
+  justify-content: center; padding: 60px 20px; gap: 12px; color: rgba(100,116,139,0.8);
+}
+
+.pharm-empty span { font-size: 48px; }
+.pharm-empty p { font-size: 16px; }
+
+.pharm-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px;
+}
+
+.pharm-card {
+  background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 14px; padding: 18px; transition: all 0.3s;
+}
+
+.pharm-card:hover {
+  border-color: rgba(255,255,255,0.1); transform: translateY(-3px);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.3);
+}
+
+.pharm-card-top {
+  display: flex; align-items: center; gap: 12px; margin-bottom: 14px;
+}
+
+.pharm-med-icon { font-size: 28px; flex-shrink: 0; }
+.pharm-med-info { flex: 1; }
+.pharm-med-name { font-size: 14px; font-weight: 600; color: white; margin-bottom: 3px; }
+.pharm-med-mfr { font-size: 12px; color: rgba(100,116,139,0.8); }
+
+.pharm-status {
+  padding: 4px 8px; border-radius: 20px; font-size: 10px;
+  font-weight: 600; text-transform: capitalize; white-space: nowrap; flex-shrink: 0;
+}
+
+.pharm-details {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 12px;
+}
+
+.pharm-detail span {
+  display: block; font-size: 10px; color: rgba(71,85,105,0.9);
+  text-transform: uppercase; letter-spacing: 0.3px; margin-bottom: 2px;
+}
+
+.pharm-detail strong { font-size: 12px; color: rgba(226,232,240,0.9); }
+
+.pharm-pricing {
+  display: flex; gap: 12px; margin-bottom: 12px;
+  background: rgba(255,255,255,0.02); border-radius: 8px; padding: 10px 12px;
+}
+
+.pharm-price { flex: 1; }
+
+.pharm-price span {
+  display: block; font-size: 10px; color: rgba(71,85,105,0.9);
+  text-transform: uppercase; margin-bottom: 2px;
+}
+
+.pharm-price strong { font-size: 14px; color: white; font-weight: 700; }
+
+.pharm-expiry {
+  display: flex; align-items: center; gap: 6px;
+  font-size: 12px; padding: 7px 10px; border-radius: 8px; margin-bottom: 10px;
+}
+
+.pharm-expiry.ok { background: rgba(16,185,129,0.05); color: rgba(16,185,129,0.8); border: 1px solid rgba(16,185,129,0.15); }
+.pharm-expiry.warn { background: rgba(245,158,11,0.05); color: #f59e0b; border: 1px solid rgba(245,158,11,0.2); }
+.pharm-expiry.danger { background: rgba(239,68,68,0.05); color: #ef4444; border: 1px solid rgba(239,68,68,0.2); }
+.pharm-expiry.expired { background: rgba(239,68,68,0.1); color: #ef4444; border: 1px solid rgba(239,68,68,0.3); }
+
+.expiry-countdown {
+  margin-left: auto; font-size: 11px; font-weight: 700;
+}
+
+.pharm-stock-bar {
+  height: 4px; background: rgba(255,255,255,0.06); border-radius: 2px; overflow: hidden;
+}
+
+.pharm-stock-fill { height: 100%; border-radius: 2px; transition: width 0.5s ease; }
+
+@media (max-width: 768px) {
+  .pharm-toolbar { flex-direction: column; align-items: stretch; }
+  .pharm-grid { grid-template-columns: 1fr; }
+}

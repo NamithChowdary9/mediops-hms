@@ -1,0 +1,31 @@
+.glass-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: all 0.3s ease;
+}
+
+.glass-icon:hover {
+  background: rgba(79, 142, 247, 0.15);
+  border-color: rgba(79, 142, 247, 0.3);
+  transform: translateY(-2px);
+}
+
+.glass-icon-gradient {
+  background: linear-gradient(135deg, rgba(79, 142, 247, 0.1), rgba(124, 92, 252, 0.1));
+}
+
+.glass-icon-sm {
+  padding: 6px;
+  border-radius: 10px;
+}
+
+.glass-icon-lg {
+  padding: 14px;
+  border-radius: 18px;
+}
